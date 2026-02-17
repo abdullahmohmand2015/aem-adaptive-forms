@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/wmata" mode="merge"/>
+    <filter root="/content/wmata" mode="merge"/>
+    <filter root="/content/dam/wmata" mode="merge">
+        <exclude pattern="/content/dam/wmata(/.*)?"/>
+        <include pattern="/content/dam/wmata/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/wmata/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/wmata" mode="merge"/>
+</workspaceFilter>

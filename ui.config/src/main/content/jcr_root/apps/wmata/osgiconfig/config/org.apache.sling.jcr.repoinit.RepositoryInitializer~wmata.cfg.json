@@ -1,0 +1,7 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/dam/wmata",
+        "create path (nt:unstructured) /content/dam/wmata/jcr:content",
+        "set properties on /content/dam/wmata/jcr:content\n  set cq:conf{String} to /conf/wmata\n  set jcr:title{String} to \"WMATA Project\"\nend"
+    ]
+}
